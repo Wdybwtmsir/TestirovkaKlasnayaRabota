@@ -13,18 +13,19 @@ namespace Lab7Test
             options.AddArguments("--disable-infobars");
             IWebDriver webDriver = new ChromeDriver();
             webDriver.Url = "https://www.tutu.ru/";
-            IWebElement button = webDriver.FindElement(By.XPath("/html/body/div[1]/div[2]/div/div/div[2]/div[1]/button[1]"));
-            button.Click();
-            IWebElement search = webDriver.FindElement(By.XPath("/html/body/div[1]/div[2]/div/div/div[2]/div[2]/div/div[1]/div/div[1]/div/label/input"));
-            search.SendKeys("Москва");
-            IWebElement moskvaclick = webDriver.FindElement(By.XPath("/html/body/iframe[2]"));
-            moskvaclick.Click();
-            IWebElement data = webDriver.FindElement(By.XPath("/html/body/div[1]/div[2]/div/div/div[2]/div[2]/div/div[2]/div[1]/div[1]/div/label/input"));
-            data.Click();
-            IWebElement data1 = webDriver.FindElement(By.XPath("/html/body/div[5]/div/div/div/div/div/div/div[1]/div/div/div[2]/div[1]/div[3]/div[1]/div[3]/span"));
-            data1.Click();
-            IWebElement data2 = webDriver.FindElement(By.XPath("/html/body/div[5]/div/div/div/div/div/div/div[1]/div/div/div[2]/div[2]/div[3]/div[1]/div[5]/span"));
-            data2.Click();
+            IWebElement busbutton = webDriver.FindElement(By.XPath("/html/body/div[1]/div[2]/div/div/div[2]/div[1]/button[4]"));
+            busbutton.Click();
+            IWebElement moskowbut = webDriver.FindElement(By.XPath("/html/body/div[1]/div[2]/div/div/div[2]/div[2]/div/div[1]/div[1]/div[2]/button[1]"));
+            moskowbut.Click();
+            IWebElement piterbut = webDriver.FindElement(By.XPath("/html/body/div[1]/div[2]/div/div/div[2]/div[2]/div/div[1]/div[2]/div[2]/button[1]"));
+            piterbut.Click();
+            IWebElement segodnyabut = webDriver.FindElement(By.XPath("/html/body/div[1]/div[2]/div/div/div[2]/div[2]/div/div[2]/div[1]/div[2]/button[1]"));
+            segodnyabut.Click();
+            IWebElement findbus = webDriver.FindElement(By.XPath("/html/body/div[1]/div[2]/div/div/div[2]/div[2]/div/div[2]/div[3]/button"));
+            findbus.Click();
+
+
+            moskowbut.Click();
             //webDriver.Close();
             //webDriver.Quit();
         }
